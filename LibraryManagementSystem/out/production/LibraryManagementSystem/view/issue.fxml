@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.IssueController">
+
+    <children>
+        <Button text="Logout"
+                layoutX="280" layoutY="10"
+                onAction="#logout"/>
+
+
+        <Label text="Issue Book"
+               layoutX="150" layoutY="20"/>
+
+        <TextField fx:id="bookIdField"
+                   promptText="Book ID"
+                   layoutX="100" layoutY="60"/>
+
+        <Button text="Issue"
+                layoutX="140" layoutY="100"
+                onAction="#issueBook"/>
+
+        <Separator layoutX="50" layoutY="150"
+                   prefWidth="300"/>
+
+        <Label text="Return Book"
+               layoutX="140" layoutY="170"/>
+
+        <TextField fx:id="issueIdField"
+                   promptText="Issue ID"
+                   layoutX="100" layoutY="210"/>
+
+        <Button text="Return"
+                layoutX="140" layoutY="250"
+                onAction="#returnBook"/>
+
+    </children>
+</AnchorPane>

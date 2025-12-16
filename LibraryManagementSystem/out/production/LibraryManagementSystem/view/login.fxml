@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.LoginController">
+
+    <children>
+        <Label text="Library Management System"
+               layoutX="170" layoutY="30"/>
+
+        <TextField fx:id="usernameField"
+                   promptText="Username"
+                   layoutX="150" layoutY="80"/>
+
+        <PasswordField fx:id="passwordField"
+                       promptText="Password"
+                       layoutX="150" layoutY="120"/>
+
+        <Button text="Login"
+                layoutX="200" layoutY="170"
+                onAction="#login"/>
+    </children>
+</AnchorPane>

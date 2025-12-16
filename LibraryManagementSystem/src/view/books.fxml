@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.BookController">
+
+    <children>
+        <Label text="Library Management System"
+               layoutX="260" layoutY="10"/>
+        <Button text="Logout"
+                layoutX="700" layoutY="10"
+                onAction="#logout"/>
+
+
+        <TextField fx:id="titleField"
+                   promptText="Book Title"
+                   layoutX="20" layoutY="50"/>
+
+        <TextField fx:id="authorField"
+                   promptText="Author"
+                   layoutX="200" layoutY="50"/>
+
+        <TextField fx:id="quantityField"
+                   promptText="Quantity"
+                   layoutX="380" layoutY="50"/>
+
+        <Button text="Add"
+                layoutX="560" layoutY="50"
+                onAction="#addBook"/>
+
+        <Button text="Update"
+                layoutX="620" layoutY="50"
+                onAction="#updateBook"/>
+
+        <Button text="Delete"
+                layoutX="700" layoutY="50"
+                onAction="#deleteBook"/>
+
+        <TableView fx:id="bookTable"
+                   onMouseClicked="#selectBook"
+                   layoutX="20" layoutY="100"
+                   prefWidth="760" prefHeight="300">
+
+            <columns>
+                <TableColumn fx:id="colId" text="ID" prefWidth="60"/>
+                <TableColumn fx:id="colTitle" text="Title" prefWidth="220"/>
+                <TableColumn fx:id="colAuthor" text="Author" prefWidth="220"/>
+                <TableColumn fx:id="colQuantity" text="Quantity" prefWidth="100"/>
+            </columns>
+        </TableView>
+    </children>
+</AnchorPane>
